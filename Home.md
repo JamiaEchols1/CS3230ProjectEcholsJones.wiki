@@ -9,4 +9,6 @@ Rasheed Jones - rjones47@my.westga.edu
 Jamia Echols - jechols5@my.westga.edu
 
 ***
+Product Backlog
 
+The product backlog is in the code section and is the file named ProductBacklog.pdf
