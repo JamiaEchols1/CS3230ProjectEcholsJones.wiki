@@ -1,6 +1,6 @@
 Purpose:
 
-The purpose of this project is to create a furniture rental system. This furniture rental system provides a member-only service where a customer is able to rent different pieces of furniture and employees are able to keep track of rental via the rental trans action.
+The purpose of this project is to create a furniture rental system. This furniture rental system provides a member-only service where a customer is able to rent different pieces of furniture and employees are able to keep track of rental via the rental transaction.
 
 ***
 Members:
