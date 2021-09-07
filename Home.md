@@ -11,4 +11,4 @@ Jamia Echols - jechols5@my.westga.edu
 ***
 Product Backlog
 
-The product backlog is in the code section and is the file named ProductBacklog.pdf
+[Product Backlog](https://github.com/JamiaEchols1/CS3230ProjectEcholsJones/blob/master/Product%20Backlog.pdf)
