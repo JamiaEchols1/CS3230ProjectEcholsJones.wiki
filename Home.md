@@ -9,6 +9,6 @@ Rasheed Jones - rjones47@my.westga.edu
 Jamia Echols - jechols5@my.westga.edu
 
 ***
-Product Backlog
+Product Backlog:
 
 [Product Backlog](https://github.com/JamiaEchols1/CS3230ProjectEcholsJones/blob/master/Product%20Backlog.pdf)
