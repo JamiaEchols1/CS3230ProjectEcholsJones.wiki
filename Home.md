@@ -11,4 +11,10 @@ Jamia Echols - jechols5@my.westga.edu
 ***
 Product Backlog:
 
-[Product Backlog](https://github.com/JamiaEchols1/CS3230ProjectEcholsJones/blob/master/Product%20Backlog.pdf)
+[Product Backlog](https://github.com/JamiaEchols1/CS3230ProjectEcholsJones/blob/master/Product_Backlog_-_Sheet1%20(1).pdf)
+
+
+***
+
+ERD and Relational Schema
+[ERD and Relational Schema](https://github.com/JamiaEchols1/CS3230ProjectEcholsJones/blob/master/Iteration1DB-RasheedJones-JamiaEchols%20(2).pdf)
